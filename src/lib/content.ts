@@ -38,7 +38,7 @@ export type Session = {
 
 export const SESSIONS: Session[] = [
   {
-    n: 1, date: "2026-12-08", short: "Mar 8 dic", long: "Martes 8 de diciembre",
+    n: 1, date: "2026-12-11", short: "Vie 11 dic", long: "Viernes 11 de diciembre",
     title: "Cristo antes de Belén",
     theme: "Antes de nacer en un establo, Jesucristo ya había sido escogido para ser nuestro Salvador. Esta sesión pone el nacimiento dentro del plan del Padre.",
     reading: `[*Jesús el Cristo*, capítulo 2: Preexistencia y preordinación del Cristo](${es("manual/jesus-the-christ/chapter-2")}) (completo)`,
@@ -58,7 +58,7 @@ export const SESSIONS: Session[] = [
     ],
   },
   {
-    n: 2, date: "2026-12-11", short: "Vie 11 dic", long: "Viernes 11 de diciembre",
+    n: 2, date: "2026-12-15", short: "Mar 15 dic", long: "Martes 15 de diciembre",
     title: "Zacarías, Elisabet y el precursor",
     theme: "Dios contesta oraciones de años y prepara el camino. El anuncio de Juan el Bautista abre el relato del nacimiento.",
     reading: `[*Jesús el Cristo*, capítulo 7, parte 1](${es("manual/jesus-the-christ/chapter-7")}): sección “Juan el Precursor”.`,
@@ -79,7 +79,7 @@ export const SESSIONS: Session[] = [
     ],
   },
   {
-    n: 3, date: "2026-12-15", short: "Mar 15 dic", long: "Martes 15 de diciembre",
+    n: 3, date: "2026-12-18", short: "Vie 18 dic", long: "Viernes 18 de diciembre",
     title: "“He aquí la sierva del Señor”",
     theme: "María recibe la visita de Gabriel, visita a Elisabet, y José decide confiar. Dos personas comunes dicen sí a algo que no entienden del todo.",
     reading: `[*Jesús el Cristo*, capítulo 7, parte 2](${es("manual/jesus-the-christ/chapter-7")}): secciones “La anunciación a la virgen”, “María visita a su prima Elisabet” y “María y José”.`,
@@ -102,7 +102,7 @@ export const SESSIONS: Session[] = [
     ],
   },
   {
-    n: 4, date: "2026-12-17", short: "Jue 17 dic", long: "Jueves 17 de diciembre",
+    n: 4, date: "2026-12-21", short: "Lun 21 dic", long: "Lunes 21 de diciembre",
     title: "El niño de Belén",
     theme: "El Hijo de Dios nace en el lugar más humilde. Los pastores son los primeros en saberlo, y en el templo Simeón y Ana lo reconocen.",
     reading: `[*Jesús el Cristo*, capítulo 8, parte 1](${es("manual/jesus-the-christ/chapter-8")}): secciones “El nacimiento de Jesús” y “La observancia estricta de los requisitos de la ley”.`,
