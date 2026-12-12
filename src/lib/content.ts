@@ -52,9 +52,13 @@ export const SESSIONS: Session[] = [
     references: [`[*Predicad Mi Evangelio*, capítulo 3, lección 2: El plan de salvación del Padre Celestial](${PMG}). Lee la sección sobre la vida preterrenal.`],
     soul: "¿De dónde vengo? ¿Cuál es el propósito de la vida?",
     questions: [
-      "¿Cómo responde el capítulo 2 a la pregunta “de dónde vengo”, para Jesús y para ti?",
-      "Si Su misión se decidió antes de la creación, ¿qué te dice eso del amor del Padre por ti?",
-      "El rey Benjamín supo el nombre de la madre del Salvador siglos antes. ¿Qué te enseña eso sobre la manera en que Dios prepara Su obra?",
+      "¿Qué sientes al pensar que tu necesidad de un Salvador fue contemplada desde antes de que nacieras?",
+      "¿Por qué crees que importaba tanto defender la libertad de escoger?",
+      "¿En qué decisiones de hoy sientes que ejerces ese albedrío, y cómo las vives?",
+      "¿Qué te dice del Padre que Su plan incluyera la libertad, aun sabiendo que podíamos equivocarnos?",
+      "Si el Salvador “se hizo carne” y vivió entre nosotros, ¿qué te dice eso sobre cuánto entiende lo que tú vives?",
+      "¿Qué significa para ti que el Señor se mostrara tal como es, y cómo lo relacionas con tu propia vida?",
+      "¿Cómo te ayuda saber que no estás solo, ni ahora ni en el pasado, a la hora de buscar a Dios?",
     ],
   },
   {
